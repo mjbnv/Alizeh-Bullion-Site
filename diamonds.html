@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IGI-Certified Lab-Grown Diamonds: Round, Pear, Oval, Radiant | Alizeh Bullion</title>
+  <meta name="description" content="IGI-certified CVD lab-grown diamonds in Dubai: D–F round brilliants from 1 to 3 carats, plus fancy pink and yellow diamonds up to 7 carats. Prices on request.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 90'%3E%3Cpath fill='%23C6A15B' d='M4 88 44 2h14l16 38-14 12-9-22-30 58zM64 58l14-12 18 42H80z'/%3E%3C/svg%3E">
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/tw.js"></script>
+  <link rel="stylesheet" href="assets/site.css">
+  <style>
+    /* Spec row on each card: three small columns divided by hairlines */
+    .specs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .specs > div { padding: .7rem .25rem; text-align: center; }
+    .specs > div + div { border-left: 1px solid var(--line); }
+    .specs dt { font-size: .62rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-faint); }
+    .specs dd { margin-top: .3rem; font-weight: 600; color: var(--ink); font-size: .92rem; line-height: 1.25; }
+    .card-open { cursor: pointer; text-align: left; width: 100%; }
+    .card-open:focus-visible { outline: 2px solid var(--gold-deep); outline-offset: -2px; }
+    /* Detail sheet */
+    dialog.sheet { padding: 0; border: 0; background: transparent; max-width: min(56rem, calc(100vw - 2rem)); width: 100%; max-height: calc(100dvh - 2rem); }
+    dialog.sheet::backdrop { background: rgba(58, 47, 30, .42); backdrop-filter: blur(3px); }
+    dialog.sheet[open] .sheet-body { animation: sheet-in .5s var(--spring); }
+    @keyframes sheet-in { from { opacity: 0; transform: translateY(14px) scale(.985); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) { dialog.sheet[open] .sheet-body { animation: none; } }
+    .sheet-body { max-height: calc(100dvh - 2rem); overflow-y: auto; }
+    .tag-treated { display: inline-block; font-size: .66rem; font-weight: 600; letter-spacing: .08em; color: var(--gold-dark); background: rgba(232, 212, 167, .45); border: 1px solid var(--line); border-radius: 4px; padding: .15rem .45rem; }
+  </style>
+</head>
+<body data-page="diamonds" class="antialiased">
+  <div data-header></div>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="surface-marble grain overflow-hidden">
+      <div class="max-w-site mx-auto px-5 md:px-8 pt-16 pb-16 md:pt-24 md:pb-24 grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-6" data-stagger="120">
+          <p class="label">Diamonds</p>
+          <h1 class="h-display text-[clamp(2.4rem,5vw,4.2rem)] mt-5 [text-wrap:balance]">Lab-grown diamonds, IGI&nbsp;certified.</h1>
+          <p class="lede mt-5">Colourless round brilliants from 1 to 3 carats, and fancy pink and yellow diamonds up to 7 carats. Every stone comes with its IGI report, and the report number is laser-inscribed on the diamond itself.</p>
+          <div class="flex flex-wrap gap-3 mt-9">
+            <a class="btn btn-gold" href="#collection">Browse diamonds</a>
+            <a class="btn btn-wa" data-wa="Hello Alizeh Bullion, I would like to ask about your diamonds." href="#"><span data-wa-icon></span>Ask on WhatsApp</a>
+          </div>
+        </div>
+        <div class="lg:col-span-6" data-reveal="right">
+          <div class="panel-float p-2">
+            <div class="rounded-[10px] overflow-hidden aspect-[3/2]"><img src="assets/img/diamonds/round-white.jpg" alt="A round brilliant diamond seen from above and from the side, on ivory marble" class="w-full h-full object-cover"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collection -->
+    <section id="collection" class="surface-ivory py-20 md:py-24">
+      <div class="max-w-site mx-auto px-5 md:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6" data-reveal>
+          <div>
+            <p class="label">In stock</p>
+            <h2 class="sec-title mt-5">Available diamonds.</h2>
+            <p class="text-ink-soft mt-4 max-w-2xl">Prices change with the market, so we quote each stone on request. Tap Inquire for price and we'll reply on WhatsApp.</p>
+          </div>
+          <p class="text-sm text-ink-faint" data-count-label aria-live="polite"></p>
+        </div>
+
+        <div class="panel p-4 md:p-5 mt-10 flex flex-col gap-4" data-reveal>
+          <div class="flex flex-col md:flex-row md:items-center gap-4">
+            <div class="flex gap-2 overflow-x-auto no-scrollbar" role="group" aria-label="Filter by colour" data-f-family></div>
+            <label class="md:ml-auto flex items-center gap-3 shrink-0">
+            <span class="text-[0.68rem] font-semibold tracking-[0.14em] uppercase text-ink-faint">Sort</span>
+            <select class="field !min-h-[2.6rem] !py-2" data-f-sort>
+              <option value="carat-desc">Carat: high to low</option>
+              <option value="carat-asc">Carat: low to high</option>
+            </select>
+            </label>
+          </div>
+          <div class="flex gap-2 overflow-x-auto no-scrollbar pt-4 border-t border-gold/20" role="group" aria-label="Filter by shape" data-f-shape></div>
+        </div>
+
+        <ul class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-5" data-grid></ul>
+        <div class="hidden text-center py-16" data-empty>
+          <p class="text-ink-soft">No diamonds match these filters.</p>
+          <button type="button" class="btn btn-outline btn-sm mt-5" data-reset>Show all diamonds</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="surface-marble soft grain py-20 md:py-28">
+      <div class="max-w-site mx-auto px-5 md:px-8">
+        <div class="text-center max-w-2xl mx-auto" data-reveal>
+          <p class="label center">About our diamonds</p>
+          <h2 class="sec-title mt-5">What you're buying.</h2>
+        </div>
+        <ul class="mt-14 grid md:grid-cols-3 gap-5" data-stagger="120">
+          <li class="panel p-8"><h3 class="h-card text-lg">Graded by IGI</h3><p class="text-sm text-ink-soft mt-2">Each diamond is graded by the International Gemological Institute for carat, colour, clarity and cut. Check any report number at igi.org.</p></li>
+          <li class="panel p-8"><h3 class="h-card text-lg">Lab-grown by CVD</h3><p class="text-sm text-ink-soft mt-2">Grown by chemical vapour deposition, a lab-grown diamond is real diamond: the same carbon crystal, hardness and sparkle as a mined stone.</p></li>
+          <li class="panel p-8"><h3 class="h-card text-lg">See it in person</h3><p class="text-sm text-ink-soft mt-2">View any stone with its paper report at our Gold Souk showroom, or ask us for photos and a video on WhatsApp.</p></li>
+        </ul>
+        <p class="text-xs text-ink-faint text-center mt-12 max-w-3xl mx-auto">Images show each diamond shape and colour and are not photographs of the individual stone. Photographs and the IGI report of any stone are available on request. Fancy pink diamonds marked "post-growth treated" carry that note on their IGI report.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Detail sheet -->
+  <dialog class="sheet" data-sheet aria-labelledby="sheet-title">
+    <div class="sheet-body panel-float grid md:grid-cols-[1.15fr_1fr] md:items-center">
+      <div class="p-2"><div class="rounded-[10px] overflow-hidden aspect-[3/2]"><img data-s-img src="" alt="" class="w-full h-full object-cover"></div></div>
+      <div class="p-6 md:p-8 flex flex-col">
+        <div class="flex items-start justify-between gap-4">
+          <div>
+            <p class="text-sm text-ink-faint" data-s-sub></p>
+            <h2 id="sheet-title" class="h-card text-2xl mt-1" data-s-title></h2>
+          </div>
+          <button type="button" class="icon-btn shrink-0 -mr-2 -mt-1" data-s-close aria-label="Close">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+          </button>
+        </div>
+        <table class="ledger mt-6 text-sm"><tbody data-s-rows></tbody></table>
+        <p class="text-sm text-ink-soft mt-4 hidden" data-s-treated>The IGI report for this diamond notes indications of post-growth treatment.</p>
+        <p class="text-sm text-ink-faint mt-4">Verify report <span class="num text-ink" data-s-igi></span> at <a class="link" href="https://www.igi.org/" target="_blank" rel="noopener">igi.org</a>.</p>
+        <div class="flex flex-wrap gap-3 mt-auto pt-8">
+          <a class="btn btn-wa" data-s-wa href="#" target="_blank" rel="noopener"><span data-wa-icon></span>Inquire for price</a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <div data-footer></div>
+
+  <script src="assets/diamonds-data.js"></script>
+  <script src="assets/site.js"></script>
+  <script>
+    (() => {
+      const { waLink, waIcon, reveal } = AB;
+      const D = window.AB_DIAMONDS || [];
+      const $ = (s) => document.querySelector(s);
+      const state = { family: 'all', shape: 'all', sort: 'carat-desc' };
+      const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+      const ct = (d) => `${d.carat.toFixed(2)} ct`;
+      const colourText = (d) => d.fancy ? d.color.replace(/^Fancy\s+/i, '') : d.color;
+      const title = (d) => `${ct(d)} ${d.fancy ? `${colourText(d)} ` : ''}${d.shape}`;
+      const message = (d) => `Hello Alizeh Bullion, I'm interested in the ${ct(d)} ${d.shape} lab-grown diamond, ${d.fancy ? colourText(d) : `${d.color} colour`}, ${d.clarity} clarity (IGI ${d.igi}). Could you share the price?`;
+      const third = (d) => d.fancy ? ['Polish', d.polish === 'Excellent' ? 'EX' : d.polish] : ['Cut', d.cut];
+
+      // Filters
+      const families = [['all', 'All'], ['white', 'Colourless'], ['fancy', 'Fancy colour']];
+      const shapes = ['all', ...new Set(D.map((d) => d.shape))];
+      const chip = (group, val, label) => `<button type="button" class="chip shrink-0 whitespace-nowrap" data-${group}="${esc(val)}" aria-pressed="${state[group] === val}">${esc(label)}</button>`;
+      const drawChips = () => {
+        $('[data-f-family]').innerHTML = families.map(([v, l]) => chip('family', v, l)).join('');
+        $('[data-f-shape]').innerHTML = shapes.map((s) => chip('shape', s, s === 'all' ? 'All shapes' : s)).join('');
+      };
+
+      const visible = () => D.filter((d) =>
+        (state.family === 'all' || (state.family === 'fancy') === d.fancy) &&
+        (state.shape === 'all' || d.shape === state.shape)
+      ).sort((a, b) => state.sort === 'carat-asc' ? a.carat - b.carat : b.carat - a.carat);
+
+      const card = (d, i) => {
+        const [tl, tv] = third(d);
+        return `<li class="panel lift overflow-hidden flex flex-col group" data-reveal style="--d:${Math.min(i, 8) * 60}ms">
+          <button type="button" class="card-open" data-open="${d.igi}" aria-label="Details for the ${esc(title(d))} diamond">
+            <div class="img-treat aspect-[3/2]"><img src="${d.image}" alt="" loading="lazy"></div>
+            <div class="px-6 pt-5">
+              <h3 class="h-card text-lg">${esc(title(d))}</h3>
+              <p class="text-xs text-ink-faint mt-1 num">IGI ${d.igi}${d.treated ? ' &nbsp;<span class="tag-treated">Post-growth treated</span>' : ''}</p>
+            </div>
+          </button>
+          <div class="px-6 pb-6 pt-4 flex-1 flex flex-col">
+            <dl class="specs"><div><dt>Colour</dt><dd>${esc(colourText(d))}</dd></div><div><dt>Clarity</dt><dd>${esc(d.clarity)}</dd></div><div><dt>${tl}</dt><dd>${esc(tv)}</dd></div></dl>
+            <div class="flex gap-2 mt-auto pt-5">
+              <a class="btn btn-wa btn-sm flex-1" href="${waLink(message(d))}" target="_blank" rel="noopener">${waIcon('w-4 h-4')}Inquire for price</a>
+              <button type="button" class="btn btn-outline btn-sm" data-open="${d.igi}">Details</button>
+            </div>
+          </div>
+        </li>`;
+      };
+
+      const render = () => {
+        const list = visible();
+        $('[data-grid]').innerHTML = list.map(card).join('');
+        $('[data-empty]').classList.toggle('hidden', list.length > 0);
+        $('[data-count-label]').textContent = `${list.length} of ${D.length} diamonds`;
+        drawChips();
+        reveal($('[data-grid]'));
+      };
+
+      document.addEventListener('click', (e) => {
+        const f = e.target.closest('[data-family]'), s = e.target.closest('[data-shape]');
+        if (f) { state.family = f.dataset.family; render(); }
+        if (s) { state.shape = s.dataset.shape; render(); }
+        if (e.target.closest('[data-reset]')) { state.family = 'all'; state.shape = 'all'; render(); }
+        const o = e.target.closest('[data-open]');
+        if (o) openSheet(o.dataset.open, o);
+      });
+      $('[data-f-sort]').addEventListener('change', (e) => { state.sort = e.target.value; render(); });
+
+      // Detail sheet
+      const sheet = $('[data-sheet]');
+      let opener = null;
+      const openSheet = (igi, from) => {
+        const d = D.find((x) => x.igi === igi); if (!d) return;
+        opener = from;
+        $('[data-s-img]').src = d.image;
+        $('[data-s-img]').alt = `${d.shape} diamond seen from above and from the side`;
+        $('[data-s-title]').textContent = title(d);
+        $('[data-s-sub]').textContent = d.fancy ? 'Lab-grown fancy colour diamond' : 'Lab-grown diamond';
+        const rows = [['Carat', d.carat.toFixed(2)], ['Shape', d.shape], ['Colour', d.color], ['Clarity', d.clarity],
+          ...(d.cut ? [['Cut', d.cut]] : []), ['Polish', d.polish], ['Symmetry', d.symmetry], ['Fluorescence', d.fluorescence],
+          ['Measurements', `${d.measurements} mm`], ['Growth', 'CVD lab-grown']].filter(([, v]) => v);
+        $('[data-s-rows]').innerHTML = rows.map(([k, v]) => `<tr><th scope="row">${k}</th><td class="!whitespace-normal">${esc(v)}</td></tr>`).join('');
+        $('[data-s-treated]').classList.toggle('hidden', !d.treated);
+        $('[data-s-igi]').textContent = d.igi;
+        $('[data-s-wa]').href = waLink(message(d));
+        sheet.showModal();
+      };
+      const closeSheet = () => { sheet.close(); };
+      sheet.addEventListener('close', () => opener?.focus());
+      sheet.addEventListener('click', (e) => { if (e.target === sheet || e.target.closest('[data-s-close]')) closeSheet(); });
+
+      render();
+    })();
+  </script>
+</body>
+</html>

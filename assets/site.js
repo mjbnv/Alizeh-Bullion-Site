@@ -89,7 +89,7 @@
   const page = document.body.dataset.page;
   const links = [
     ['index.html', 'Home', 'home'], ['index.html#about', 'About', 'about'], ['gold.html', 'Gold', 'gold'],
-    ['watches.html', 'Watches', 'watches'], ['rates.html', 'Live Rates', 'rates'], ['index.html#contact', 'Contact', 'contact'],
+    ['watches.html', 'Watches', 'watches'], ['diamonds.html', 'Diamonds', 'diamonds'], ['rates.html', 'Live Rates', 'rates'], ['index.html#contact', 'Contact', 'contact'],
   ];
   const navLinks = () => links.map(([href, label, key]) => `<a class="nav-link" href="${href}" ${key === page ? 'aria-current="page"' : ''}>${label}</a>`).join('');
   const logo = (size = 'sm') => `<span class="flex items-center gap-3">${mark(size === 'sm' ? 'w-9 h-8' : 'w-12 h-11')}<span class="leading-none"><span class="wordmark block ${size === 'sm' ? 'text-[0.95rem]' : 'text-xl'} text-ink">Alizeh</span><span class="wordmark block ${size === 'sm' ? 'text-[0.56rem] mt-1' : 'text-[0.7rem] mt-1.5'} text-gold-deep !tracking-[0.62em]">Bullion</span></span></span>`;
@@ -171,6 +171,7 @@
           <li><a class="nav-link !text-sm" href="gold.html#scrap">Scrap gold</a></li>
           <li><a class="nav-link !text-sm" href="gold.html#jewellery">Jewellery</a></li>
           <li><a class="nav-link !text-sm" href="watches.html">Luxury watches</a></li>
+          <li><a class="nav-link !text-sm" href="diamonds.html">Lab-grown diamonds</a></li>
           <li><a class="nav-link !text-sm" href="rates.html">Live rates</a></li>
         </ul>
       </div>
